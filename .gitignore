@@ -1,0 +1,52 @@
+# Go build outputs
+/bin/
+/obj/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage.out
+
+# Build directories
+_dist/
+dist/
+_build/
+
+# Dependency directories (vendored code may be committed if you prefer)
+vendor/
+
+# Go test cache
+/testcache
+
+# GoLand / JetBrains
+.idea/
+*.iml
+
+# Editor temp files
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# VS Code
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.log
+*.log.*
+coverage/
+
